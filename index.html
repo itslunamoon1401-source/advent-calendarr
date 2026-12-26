@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Advent Calendar — Святковий адвент-челендж</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Marck+Script&family=Montserrat:wght@400;500;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#home" class="logo">
+        <img src="https://i.postimg.cc/k2L3Rwrr/image-2.png" alt="Advent Calendar" class="logo__img" onerror="this.src='https://placehold.co/160x54/ffffff/ad1e10?text=Advent+Calendar'">
+      </a>
+
+      <nav class="nav">
+        <a href="#home" class="nav__link">Головна</a>
+        <a href="#calendar" class="nav__link">Календар</a>
+        <a href="#tasks" class="nav__link">Завдання</a>
+        <a href="#contacts" class="nav__link">Контакти</a>
+      </nav>
+
+      <button class="burger-btn" id="burgerBtn" aria-label="Відкрити меню">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+ 
+    <div class="mobile-menu" id="mobileMenu">
+      <div class="mobile-menu__top">
+        <a href="#home" class="logo">
+          <img src="https://i.postimg.cc/k2L3Rwrr/image-2.png" alt="Advent Calendar" class="logo__img" onerror="this.src='https://placehold.co/140x42/ffffff/ad1e10?text=Advent'">
+        </a>
+        <button class="close-btn" id="closeBtn" aria-label="Закрити меню">✕</button>
+      </div>
+      <nav class="mobile-menu__nav">
+        <a href="#home" class="mobile-menu__link">Головна</a>
+        <a href="#calendar" class="mobile-menu__link">Календар</a>
+        <a href="#tasks" class="mobile-menu__link">Завдання</a>
+        <a href="#contacts" class="mobile-menu__link">Контакти</a>
+      </nav>
+    </div>
+  </header>
+
+
+  <section id="home" class="hero">
+    <div class="container hero__inner">
+      <h1 class="hero__title">Твій святковий адвент-челендж починається тут</h1>
+      <p class="hero__subtitle">
+        24 дні — 24 цікаві завдання, ідеї та маленькі сюрпризи. Обирай віконце у календарі, переходь до завдання та відмічай свій прогрес!
+      </p>
+      <a href="#calendar" class="hero-btn">
+        <img src="https://i.postimg.cc/tgZcY3gF/knopka.png" alt="Перейти до календаря" onerror="this.src='https://placehold.co/400x70/ad1e10/ffffff?text=Перейти+до+календаря'">
+      </a>
+    </div>
+  </section>
+
+
+  <section id="calendar" class="calendar-section">
+    <div class="container">
+      <div class="calendar-grid">
+        <a href="#day-1" class="day-card day-card--active is-opened">1</a>
+        <a href="#day-2" class="day-card">2</a>
+        <a href="#day-3" class="day-card">3</a>
+        <a href="#day-4" class="day-card">4</a>
+        <a href="#day-5" class="day-card">5</a>
+        <a href="#day-6" class="day-card">6</a>
+        <a href="#day-7" class="day-card">7</a>
+        <a href="#day-8" class="day-card">8</a>
+        <a href="#day-9" class="day-card">9</a>
+        <a href="#day-10" class="day-card">10</a>
+        <a href="#day-11" class="day-card">11</a>
+        <a href="#day-12" class="day-card">12</a>
+        <a href="#day-13" class="day-card">13</a>
+        <a href="#day-14" class="day-card">14</a>
+        <a href="#day-15" class="day-card">15</a>
+        <a href="#day-16" class="day-card">16</a>
+        <a href="#day-17" class="day-card">17</a>
+        <a href="#day-18" class="day-card">18</a>
+        <a href="#day-19" class="day-card">19</a>
+        <a href="#day-20" class="day-card">20</a>
+        <a href="#day-21" class="day-card">21</a>
+        <a href="#day-22" class="day-card">22</a>
+        <a href="#day-23" class="day-card">23</a>
+        <a href="#day-24" class="day-card">24</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="tasks" class="tasks-section">
+    <div class="container">
+      <div class="tasks-section__top">
+        <h2 class="tasks-section__heading" id="tasksHeading">Усі 24 святкові завдання</h2>
+        <button type="button" class="tasks-toggle-btn" id="toggleAllBtn">Показати усі 24 завдання</button>
+      </div>
+
+      <ol class="tasks-list tasks-list--single" id="tasksList">
+        <li id="day-1" class="task-item is-selected task-item--highlighted">
+          <h3 class="task-item__title">День 1. Святковий плейлист</h3>
+          <p class="task-item__desc">Увімкни фонову різдвяну музику або джазові кавери на відомі зимові хіти. Створи власну добірку треків, яка супроводжуватиме тебе весь грудень. Музика миттєво перемикає настрій у святковий режим навіть у звичайний будній день.</p>
+        </li>
+        <li id="day-2" class="task-item">
+          <h3 class="task-item__title">День 2. Густе домашнє какао</h3>
+          <p class="task-item__desc">Приготуй зігріваючий напій за простим рецептом: підігрій 250 мл молока, додай 2 чайні ложки какао та 3 кубики чорного шоколаду. Помішуй до повного розчинення, а зверху прикрась маршмелоу та дрібкою кориці. Випий його повільно, насолоджуючись ароматом.</p>
+        </li>
+        <li id="day-3" class="task-item">
+          <h3 class="task-item__title">День 3. Вогники затишку</h3>
+          <p class="task-item__desc">Дістань гірлянду і прикрась нею вікно, полицю або робочий стіл. Тепле світло одразу додає кімнаті казкової атмосфери та затишку довгими зимовими вечорами. Залиш її увімкненою замість звичайної лампи перед сном.</p>
+        </li>
+        <li id="day-4" class="task-item">
+          <h3 class="task-item__title">День 4. Кіновечір із класикою</h3>
+          <p class="task-item__desc">Обери один із культових новорічних фільмів — наприклад, «Сам удома», «Відпустка за обміном» або мультфільм «Клаус». Закутайся в теплий плед, візьми улюблені смаколики та влаштуй собі повноцінний вечір відпочинку. Жодних робочих справ під час перегляду!</p>
+        </li>
+        <li id="day-5" class="task-item">
+          <h3 class="task-item__title">День 5. Цитрусовий чай</h3>
+          <p class="task-item__desc">Завари чорний або зелений чай, додавши до нього кружальце свіжого апельсина, паличку кориці та два бутони гвоздики. Дай напою настоятися під кришкою п'ять хвилин, щоб розкрився пряний аромат. Цей напій чудово зігріває і пахне справжнім святом.</p>
+        </li>
+        <li id="day-6" class="task-item">
+          <h3 class="task-item__title">День 6. Вечірня прогулянка</h3>
+          <p class="task-item__desc">Вийди на вулицю ввечері, коли вже стемніло і засвітилися ліхтарі та святкові вітрини. Пройдися неквапливим кроком, вдихаючи морозне повітря та розглядаючи прикрашені вулиці. Навіть 20 хвилин такої прогулянки чудово перезавантажують думки.</p>
+        </li>
+        <li id="day-7" class="task-item">
+          <h3 class="task-item__title">День 7. Ревізія перед Новим роком</h3>
+          <p class="task-item__desc">Виділи 15 хвилин, щоб розібрати одну шухляду, полицю або папку з непотрібними файлами на телефоні. Позбудься речей, які більше не приносять користі чи радості. Звільняти простір наприкінці року — чудова звичка для легкого старту нового етапу.</p>
+        </li>
+        <li id="day-8" class="task-item">
+          <h3 class="task-item__title">День 8. Солодка випічка</h3>
+          <p class="task-item__desc">Спробуй спекти домашнє імбирне печиво з медом та спеціями або купи найсмачніший зимовий десерт у сусідній кав'ярні. Аромат випічки з корицею наповнює дім особливим теплом. Поділися частиною смаколиків із кимось із близьких.</p>
+        </li>
+        <li id="day-9" class="task-item">
+          <h3 class="task-item__title">День 9. Свічка з ароматом зими</h3>
+          <p class="task-item__desc">Запали ввечері улюблену ароматичну свічку з нотками хвої, ванілі або апельсина. М'яке мерехтіння вогника створює ідеальну атмосферу для читання чи спокійного відпочинку після насиченого дня.</p>
+        </li>
+        <li id="day-10" class="task-item">
+          <h3 class="task-item__title">День 10. Теплий дзвінок</h3>
+          <p class="task-item__desc">Зателефонуй або запиши голосове повідомлення другу чи родичу, з яким давно не спілкувалися. Просто поцікався, як справи, та побажай гарного настрою — несподівана увага зігріває краще за будь-який светр.</p>
+        </li>
+        <li id="day-11" class="task-item">
+          <h3 class="task-item__title">День 11. Список ідей для подарунків</h3>
+          <p class="task-item__desc">Візьми блокнот і запиши ідеї подарунків для близьких, щоб уникнути передсвяткової метушні в останні дні грудня. Не забудь додати до списку один приємний сюрприз і для себе!</p>
+        </li>
+        <li id="day-12" class="task-item">
+          <h3 class="task-item__title">День 12. Зимова фотопрогулянка</h3>
+          <p class="task-item__desc">Зроби кілька затишних зимових знімків: сніг на гілках, вогники вітрин чи стаканчик гарячої кави в руках. Збережи ці моменти, щоб потім зібрати теплий фотоальбом грудня.</p>
+        </li>
+        <li id="day-13" class="task-item">
+          <h3 class="task-item__title">День 13. Вечір без екранів</h3>
+          <p class="task-item__desc">Відклади телефон і ноутбук за дві години до сну. Почитай паперову книгу, помалюй або просто полежи в тиші під улюблену спокійну музику, даючи очам та мозку відпочити.</p>
+        </li>
+        <li id="day-14" class="task-item">
+          <h3 class="task-item__title">День 14. Святковий декор своїми руками</h3>
+          <p class="task-item__desc">Виріж кілька паперових сніжинок на вікна або зроби просту композицію з ялинкових гілочок і шишок. Маленькі деталі, зроблені власноруч, додають оселі особливої душі.</p>
+        </li>
+        <li id="day-15" class="task-item">
+          <h3 class="task-item__title">День 15. Сніданок вихідного дня</h3>
+          <p class="task-item__desc">Приготуй собі особливий сніданок: панкейки з кленовим сиропом, сирники чи вівсянку з яблуками та корицею. Красиво сервіруй тарілку, ніби ти в затишному кафе.</p>
+        </li>
+        <li id="day-16" class="task-item">
+          <h3 class="task-item__title">День 16. Мандариновий настрій</h3>
+          <p class="task-item__desc">Купи кілограм найсолодших мандаринів і влаштуй цитрусове свято. Їхній запах — головний символ зими, який миттєво повертає відчуття безтурботного дитинства.</p>
+        </li>
+        <li id="day-17" class="task-item">
+          <h3 class="task-item__title">День 17. Листівка від руки</h3>
+          <p class="task-item__desc">Підпиши паперову новорічну листівку теплими словами для когось із близьких. У добу месенджерів щире побажання, написане ручкою, цінується вдвічі більше.</p>
+        </li>
+        <li id="day-18" class="task-item">
+          <h3 class="task-item__title">День 18. Затишний догляд за собою</h3>
+          <p class="task-item__desc">Влаштуй домашній спа-вечір: прийми теплу ванну або душ із улюбленим гелем, зроби маску та одягни найтепліші шкарпетки. Твоє тіло подякує за турботу.</p>
+        </li>
+        <li id="day-19" class="task-item">
+          <h3 class="task-item__title">День 19. Добрий вчинок</h3>
+          <p class="task-item__desc">Зроби маленьку добру справу: залиш приємні чайові баристі, підтримай благодійний збір або допоможи комусь із повсякденними справами. Добро завжди повертається.</p>
+        </li>
+        <li id="day-20" class="task-item">
+          <h3 class="task-item__title">День 20. Святкові шпалери</h3>
+          <p class="task-item__desc">Онови заставку на телефоні та робочому столі комп'ютера на стильну зимову ілюстрацію. Кожне розблокування екрана нагадуватиме, що свято вже зовсім поруч.</p>
+        </li>
+        <li id="day-21" class="task-item">
+          <h3 class="task-item__title">День 21. Вечір настільних ігор або головоломок</h3>
+          <p class="task-item__desc">Збери друзів чи родину за улюбленою настільною грою, або ж розклади пазл чи кросворд наодинці. Це чудовий спосіб весело та з користю провести зимовий вечір.</p>
+        </li>
+        <li id="day-22" class="task-item">
+          <h3 class="task-item__title">День 22. Лист подяки року, що минає</h3>
+          <p class="task-item__desc">Запиши 10 речей, за які ти вдячна цьому року: нові знання, приємні зустрічі, подолані виклики чи маленькі радощі. Ти зробила більше, ніж здається!</p>
+        </li>
+        <li id="day-23" class="task-item">
+          <h3 class="task-item__title">День 23. Пакування подарунків</h3>
+          <p class="task-item__desc">Увімкни святковий плейлист із першого дня, дістань крафтовий папір, стрічки та красиво запакуй підготовлені подарунки. Сам процес дарує неймовірне передчуття дива.</p>
+        </li>
+        <li id="day-24" class="task-item">
+          <h3 class="task-item__title">День 24. Загадуємо бажання!</h3>
+          <p class="task-item__desc">Ти пройшла весь адвент-челендж! Завари улюблений напій, запали вогники та сформулюй свою головну мрію на наступний рік. Нехай він буде світлим, теплим і сповненим натхнення!</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+
+  <footer id="contacts" class="footer">
+    <div class="container">
+      <div class="footer__box">
+        <div class="footer__brand">
+          <img src="https://i.postimg.cc/k2L3Rwrr/image-2.png" alt="Advent Calendar" class="footer__logo" onerror="this.src='https://placehold.co/120x44/ffffff/ad1e10?text=Advent'">
+          <div class="footer__info">
+            <p class="footer__title">Святковий адвент-челендж</p>
+            <p class="footer__copy">© 2026 Усі права захищено</p>
+          </div>
+        </div>
+
+        <div class="footer__contacts">
+          <span class="footer__label">Зв'язатися зі мною:</span>
+          <div class="footer__links">
+            <a href="https://t.me/твій_нік" target="_blank" rel="noopener noreferrer" class="footer__link">Telegram</a>
+            <a href="https://instagram.com/твій_нік" target="_blank" rel="noopener noreferrer" class="footer__link">Instagram</a>
+            <a href="mailto:example@gmail.com" class="footer__link">advent,calendar@gmail.com</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Скрипт для мобільного меню, календаря та перемикання завдань -->
+  <script>
+    const burgerBtn = document.getElementById('burgerBtn');
+    const closeBtn = document.getElementById('closeBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const mobileLinks = document.querySelectorAll('.mobile-menu__link');
+
+    if (burgerBtn && closeBtn && mobileMenu) {
+      burgerBtn.addEventListener('click', () => mobileMenu.classList.add('is-open'));
+      closeBtn.addEventListener('click', () => mobileMenu.classList.remove('is-open'));
+      mobileLinks.forEach(link => {
+        link.addEventListener('click', () => mobileMenu.classList.remove('is-open'));
+      });
+    }
+
+    const dayCards = document.querySelectorAll('.day-card');
+    const taskItems = document.querySelectorAll('.task-item');
+    const tasksList = document.getElementById('tasksList');
+    const toggleAllBtn = document.getElementById('toggleAllBtn');
+    const tasksHeading = document.getElementById('tasksHeading');
+
+    function setSingleView(dayId) {
+      if (!tasksList) return;
+      tasksList.classList.add('tasks-list--single');
+
+      taskItems.forEach(item => {
+        const isTarget = '#' + item.id === dayId;
+        item.classList.toggle('is-selected', isTarget);
+        item.classList.toggle('task-item--highlighted', isTarget);
+      });
+
+      if (toggleAllBtn) {
+        toggleAllBtn.textContent = 'Показати усі 24 завдання';
+      }
+      if (tasksHeading) {
+        tasksHeading.textContent = 'Вибране святкове завдання';
+      }
+    }
+
+    function showAllTasks() {
+      if (!tasksList) return;
+      tasksList.classList.remove('tasks-list--single');
+
+      if (toggleAllBtn) {
+        toggleAllBtn.textContent = 'Показувати лише вибраний день';
+      }
+      if (tasksHeading) {
+        tasksHeading.textContent = 'Усі 24 святкові завдання';
+      }
+    }
+
+    dayCards.forEach(card => {
+      card.addEventListener('click', (e) => {
+        const targetSelector = card.getAttribute('href');
+        const targetTask = document.querySelector(targetSelector);
+
+        dayCards.forEach(c => c.classList.remove('day-card--active'));
+        card.classList.add('day-card--active');
+        card.classList.add('is-opened');
+
+        if (targetTask) {
+          e.preventDefault();
+          setSingleView(targetSelector);
+          targetTask.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }
+      });
+    });
+
+    if (toggleAllBtn) {
+      toggleAllBtn.addEventListener('click', () => {
+        const isSingle = tasksList && tasksList.classList.contains('tasks-list--single');
+        if (isSingle) {
+          showAllTasks();
+        } else {
+          const activeCard = document.querySelector('.day-card--active') || document.querySelector('.day-card');
+          const activeHref = activeCard ? activeCard.getAttribute('href') : '#day-1';
+          setSingleView(activeHref);
+        }
+      });
+    }
+  </script>
+
+</body>
+</html>
